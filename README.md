@@ -13,6 +13,9 @@
 
 </div>
 
+> [!WARNING]
+> This plugin is deprecated and no longer maintained. Since March 31, 2025, Google has removed the Photos Library API scopes that allowed an app to read a user's library (`photoslibrary.readonly`, `photoslibrary.sharing` and `photoslibrary`). See the [Google Photos API updates](https://developers.google.com/photos/support/updates) for details. Apps can now only read the media they uploaded themselves, and reading existing photos goes through the Google Photos Picker API, where the user selects photos by hand in a Google window, so neither option fits a build-time data source. For a static photo source, we suggest exporting your photos with [Google Takeout](https://takeout.google.com/) into a local folder and sourcing them with `gatsby-source-filesystem`. Thank you to everyone who used this plugin.
+
 ---
 
 `gatsby-source-google-photos` is a [Gatsby](https://www.gatsbyjs.org/) plugin to use [Google Photos](https://photos.google.com/) as a data source.
